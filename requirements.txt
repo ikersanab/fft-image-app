@@ -1,0 +1,10 @@
+# ════════════════════════════════════════════════════════
+#  COMPRESIÓN FFT DE IMÁGENES — Dependencias
+#  Uso: pip install -r requirements.txt
+#       streamlit run app.py
+# ════════════════════════════════════════════════════════
+
+streamlit>=1.35.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+pillow>=10.3.0
